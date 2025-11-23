@@ -1,0 +1,23 @@
+{
+    "name": "dukascopy-etf-downloader",
+    "version": "1.0.0",
+    "description": "Download 1-minute OHLCV data for US ETFs from Dukascopy",
+    "main": "download-etf-data.js",
+    "scripts": {
+        "download": "node download-etf-data.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "dukascopy",
+        "etf",
+        "ohlcv",
+        "trading",
+        "market-data"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "cli-progress": "^3.12.0",
+        "dukascopy-node": "^1.45.1"
+    }
+}
