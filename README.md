@@ -64,6 +64,11 @@ Or directly:
 node download-etf-data.js
 ```
 
+Or resume download:
+```bash
+node resume-download.js
+```
+
 ## Output
 
 Data is saved in the `./data` directory with the following naming convention:
